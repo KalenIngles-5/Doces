@@ -1,0 +1,370 @@
+ <!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Doces de chocolate feitos à mão: trufas, cupcakes e chocolate para oferecer ou saborear.">
+  <meta name="theme-color" content="#6B263D">
+  <title>Sweet Luxury | Doces de chocolate feitos à mão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="jv/jv.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Saltar para o conteúdo</a>
+  <div class="scroll-progress" data-progress aria-hidden="true"></div>
+  <div class="cursor" data-cursor aria-hidden="true"></div>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Sweet Luxury, início">
+        <span class="brand-mark" aria-hidden="true">SL</span>
+        <span class="brand-text"><b>Sweet</b><small>Luxury</small></span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Principal">
+        <a href="#produtos">Produtos</a>
+        <a href="#ocasioes">Ocasiões</a>
+        <a href="#como">Como encomendar</a>
+        <a href="#contacto">Contacto</a>
+        <a class="nav-cta magnetic" href="#encomenda">Pedido (<span data-cart-count>0</span>)</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO: 4 SLIDES ============ -->
+    <section class="hero" id="top" aria-roledescription="carrossel" aria-label="Destaques">
+      <div class="hero-slides" data-slides>
+
+        <article class="hero-slide is-active" aria-roledescription="diapositivo" aria-label="1 de 4">
+          <div class="hero-visual"><img src="img/img-slider-1.jpeg" alt="Trufas de chocolate numa caixa cor-de-rosa com laço"></div>
+          <div class="hero-copy">
+            <p class="eyebrow">Feito à mão, todos os dias</p>
+            <h1 class="hero-title">Chocolate que <em>derrete</em> devagar.</h1>
+            <p class="hero-tagline">Trufas e doces de chocolate com acabamento artesanal, para oferecer ou para si.</p>
+            <div class="hero-actions">
+              <a class="btn magnetic" href="#produtos">Ver produtos</a>
+              <a class="btn-ghost light magnetic" href="#encomenda">Fazer encomenda</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" aria-roledescription="diapositivo" aria-label="2 de 4">
+          <div class="hero-visual"><img src="img/img-slider-2.jpeg" alt="Cupcake de chocolate com cobertura e morango"></div>
+          <div class="hero-copy">
+            <p class="eyebrow">Para cada ocasião</p>
+            <h2 class="hero-title">Uma <em>sobremesa</em> para cada momento.</h2>
+            <p class="hero-tagline">Para celebrar, para surpreender ou simplesmente para saborear com calma.</p>
+            <div class="hero-actions">
+              <a class="btn magnetic" href="#ocasioes">Descobrir ocasiões</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" aria-roledescription="diapositivo" aria-label="3 de 4">
+          <div class="hero-visual"><img src="img/img-slider-3.jpeg" alt="Chocolate derretido a escorrer para uma tigela de vidro"></div>
+          <div class="hero-copy">
+            <p class="eyebrow">Textura de veludo</p>
+            <h2 class="hero-title">Chocolate com <em>cremosidade</em> real.</h2>
+            <p class="hero-tagline">Derretido no momento, pronto para fondues, sobremesas e presentes.</p>
+            <div class="hero-actions">
+              <a class="btn magnetic" href="#produtos">Ver chocolate</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="hero-slide" aria-roledescription="diapositivo" aria-label="4 de 4">
+          <div class="hero-visual"><img src="img/img-slider-4.jpeg" alt="Caixa de presente com trufas de chocolate"></div>
+          <div class="hero-copy">
+            <p class="eyebrow">Para oferecer</p>
+            <h2 class="hero-title">Um presente <em>doce</em>, com carinho.</h2>
+            <p class="hero-tagline">Caixas e embalagens prontas para oferecer, com laço e dedicatória.</p>
+            <div class="hero-actions">
+              <a class="btn magnetic" href="#encomenda">Encomendar</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="hero-bar">
+        <div class="hero-dots" data-dots></div>
+        <p class="hero-count"><b data-current>01</b> / <span data-total>04</span></p>
+        <div class="hero-nav">
+          <button class="round-btn" type="button" data-prev aria-label="Diapositivo anterior">&larr;</button>
+          <button class="round-btn" type="button" data-next aria-label="Diapositivo seguinte">&rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAIXA EM MOVIMENTO ============ -->
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee-track" data-marquee>
+        <span>Trufas artesanais</span>
+        <span>Chocolate selecionado</span>
+        <span>Feito à mão</span>
+        <span>Encomendas para ocasiões especiais</span>
+        <span>Embalagens para oferecer</span>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE (só texto) ============ -->
+    <section class="section about" id="sobre">
+      <div class="container">
+        <div class="about-head reveal">
+          <p class="eyebrow">Sobre nós</p>
+          <h2>Doçura com <em>elegância</em>, em cada detalhe.</h2>
+        </div>
+        <div class="pillars">
+          <article class="pillar reveal" data-tilt style="--d:0">
+            <span class="pillar-n">01</span>
+            <h3>Chocolate escolhido</h3>
+            <p>Selecionamos cada chocolate pela textura e pelo sabor antes de o transformar.</p>
+          </article>
+          <article class="pillar reveal" data-tilt style="--d:1">
+            <span class="pillar-n">02</span>
+            <h3>Pequenos lotes</h3>
+            <p>Produzimos em quantidades pequenas para manter o acabamento cuidado de cada peça.</p>
+          </article>
+          <article class="pillar reveal" data-tilt style="--d:2">
+            <span class="pillar-n">03</span>
+            <h3>Embalagem para oferecer</h3>
+            <p>Caixas, laços e dedicatórias prontos para um presente que se sente logo à entrada.</p>
+          </article>
+          <article class="pillar reveal" data-tilt style="--d:3">
+            <span class="pillar-n">04</span>
+            <h3>Encomendas à medida</h3>
+            <p>Festas, casamentos e eventos de empresa, com quantidades e sabores combinados consigo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUTOS ============ -->
+    <section class="section products" id="produtos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Produtos</p>
+            <h2>Escolha a sua <em>doçura.</em></h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrar produtos">
+            <button class="chip is-active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+            <button class="chip" type="button" data-filter="trufas" aria-pressed="false">Trufas</button>
+            <button class="chip" type="button" data-filter="cupcakes" aria-pressed="false">Cupcakes</button>
+            <button class="chip" type="button" data-filter="chocolate" aria-pressed="false">Chocolate</button>
+          </div>
+        </div>
+        <div class="product-grid" data-products></div>
+      </div>
+    </section>
+
+    <!-- ============ COMO ENCOMENDAR (passos interativos) ============ -->
+    <section class="section process" id="como">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Como encomendar</p>
+            <h2>Quatro passos, <em>sem complicações.</em></h2>
+          </div>
+        </div>
+        <ol class="steps reveal" data-steps-list>
+          <li class="step is-active"><button type="button" data-step="0" aria-pressed="true"><span class="step-n">1</span><span>Escolha</span></button></li>
+          <li class="step"><button type="button" data-step="1" aria-pressed="false"><span class="step-n">2</span><span>Personalize</span></button></li>
+          <li class="step"><button type="button" data-step="2" aria-pressed="false"><span class="step-n">3</span><span>Confirme</span></button></li>
+          <li class="step"><button type="button" data-step="3" aria-pressed="false"><span class="step-n">4</span><span>Recolha</span></button></li>
+        </ol>
+        <div class="step-detail reveal" style="--d:1" aria-live="polite" data-step-detail>
+          <h3 data-step-title>Escolha</h3>
+          <p data-step-text></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OCASIÕES (acordeão exclusivo) ============ -->
+    <section class="section occasions" id="ocasioes">
+      <div class="container occasions-grid">
+        <div class="reveal">
+          <p class="eyebrow">Ocasiões</p>
+          <h2>Para cada <em>momento</em> da vida.</h2>
+          <p class="lead">Abra uma ocasião para ver como podemos ajudar. Cada encomenda é combinada consigo.</p>
+        </div>
+        <div class="accordion reveal" style="--d:1" data-accordion>
+          <details open>
+            <summary>Aniversários</summary>
+            <p>Caixas personalizadas com o sabor preferido de cada pessoa e uma dedicatória no cartão.</p>
+          </details>
+          <details>
+            <summary>Casamentos e noivados</summary>
+            <p>Trufas e cupcakes em quantidades para convidados, com embalagem combinada com a decoração.</p>
+          </details>
+          <details>
+            <summary>Dia dos Namorados</summary>
+            <p>Caixas de presente com laço, prontas para oferecer, com recolha marcada para o dia certo.</p>
+          </details>
+          <details>
+            <summary>Empresas e eventos</summary>
+            <p>Encomendas para reuniões, brindes e eventos, com fatura e entrega combinadas antecipadamente.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ENCOMENDA ============ -->
+    <section class="section order" id="encomenda">
+      <div class="container order-grid">
+        <div class="order-list reveal">
+          <p class="eyebrow">O seu pedido</p>
+          <h2>Quase <em>pronto.</em></h2>
+          <p class="lead">Ajuste as quantidades e indique quando quer levantar a encomenda.</p>
+          <ul class="cart" data-cart aria-live="polite"></ul>
+          <div class="cart-total"><span>Total</span><b data-cart-total>0 Kz</b></div>
+        </div>
+
+        <form class="order-form reveal" style="--d:1" data-order novalidate>
+          <h3>Dados para a recolha</h3>
+
+          <div class="field">
+            <label for="o-name">Nome</label>
+            <input id="o-name" name="name" type="text" autocomplete="name" required data-o-name>
+            <small class="error"></small>
+          </div>
+
+          <div class="field">
+            <label for="o-phone">Telefone</label>
+            <input id="o-phone" name="phone" type="tel" autocomplete="tel" required data-o-phone placeholder="Ex.: 923 456 789">
+            <small class="error"></small>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="o-date">Dia de recolha</label>
+              <input id="o-date" name="date" type="date" required data-o-date>
+              <small class="error"></small>
+            </div>
+            <div class="field">
+              <label for="o-time">Hora</label>
+              <select id="o-time" name="time" required data-o-time>
+                <option value="">Escolha uma hora</option>
+                <option>10:00</option>
+                <option>11:00</option>
+                <option>12:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>15:00</option>
+                <option>16:00</option>
+                <option>17:00</option>
+                <option>18:00</option>
+              </select>
+              <small class="error"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="o-note">Mensagem (opcional)</label>
+            <textarea id="o-note" name="note" placeholder="Ex.: embalagem para oferecer, dedicatória, alergias"></textarea>
+          </div>
+
+          <button class="btn submit magnetic" type="submit">Enviar pedido</button>
+          <p class="form-note" role="status" data-o-note></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section contact" id="contacto">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Contacto</p>
+            <h2>Vamos <em>adoçar</em> a sua ocasião.</h2>
+          </div>
+          <p class="lead">Para encomendas especiais, eventos ou dúvidas, fale connosco.</p>
+        </div>
+        <div class="contact-cards">
+          <article class="info-card reveal" data-tilt>
+            <h3>Morada</h3>
+            <p>[Rua, número, bairro, cidade]</p>
+          </article>
+          <article class="info-card reveal" data-tilt style="--d:1">
+            <h3>Telefone</h3>
+            <p><a href="tel:+000000000">[número a confirmar]</a></p>
+          </article>
+          <article class="info-card reveal" data-tilt style="--d:2">
+            <h3>Email</h3>
+            <p><a href="mailto:geral@sweetluxury.exemplo">[email a confirmar]</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ DIÁLOGO DO PRODUTO ============ -->
+  <dialog class="product-dialog" data-dialog aria-labelledby="dlg-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" type="button" data-dialog-close aria-label="Fechar">&times;</button>
+      <div class="dialog-swatch" data-dlg-swatch></div>
+      <div class="dialog-body">
+        <p class="eyebrow" data-dlg-cat></p>
+        <h3 id="dlg-title" data-dlg-name></h3>
+        <p data-dlg-desc></p>
+        <p class="dlg-price" data-dlg-price></p>
+        <div class="stepper" aria-label="Quantidade">
+          <button class="qty-btn" type="button" data-dlg-minus aria-label="Diminuir quantidade">&minus;</button>
+          <output data-dlg-qty>1</output>
+          <button class="qty-btn" type="button" data-dlg-plus aria-label="Aumentar quantidade">+</button>
+        </div>
+        <button class="btn" type="button" data-dlg-add>Adicionar ao pedido</button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">SL</span>
+          <span class="brand-text"><b>Sweet</b><small>Luxury</small></span>
+        </a>
+        <p class="footer-lead">Doces de chocolate feitos à mão, para oferecer e saborear.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <h4>Navegar</h4>
+        <a href="#produtos">Produtos</a>
+        <a href="#ocasioes">Ocasiões</a>
+        <a href="#como">Como encomendar</a>
+        <a href="#encomenda">Encomendas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div>
+        <h4>Legal</h4>
+        <a href="#">Política de privacidade</a>
+        <a href="#">Livro de reclamações</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>&copy; 2026 Sweet Luxury. Todos os direitos reservados.</small>
+    </div>
+  </footer>
+
+  <!-- CTA fixo no telemóvel -->
+  <div class="mobile-cta" aria-label="Ações rápidas">
+    <a class="btn-ghost" href="#produtos">Produtos</a>
+    <a class="btn" href="#encomenda">Encomendar</a>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+</body>
+</html>
